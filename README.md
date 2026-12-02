@@ -8,12 +8,6 @@
 
 </p>
 
-## 🌐 Live Demo
-
-**Try the application here:**
-
-https://carbon-footprint-estimator-1ixk.vercel.app/
-
 ## 📌 Project Overview
 
 Carbon Footprint Estimator is a web-based environmental analytics application developed using Python and Flask to estimate greenhouse gas emissions from everyday activities.
