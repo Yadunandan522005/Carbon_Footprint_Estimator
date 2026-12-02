@@ -183,7 +183,6 @@ Example default values:
 | Electricity | kWh | 0.50 |
 | Diesel | Liter | 2.68 |
 | Petrol | Liter | 2.31 |
-| Fertilizer | kg | 0.00 |
 
 The application also maintains separate CH₄ and N₂O factors for supported activities.
 
